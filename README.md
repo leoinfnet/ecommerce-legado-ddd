@@ -85,3 +85,5 @@ A arquitetura foi intencionalmente construída com problemas:
 - ausência de Aggregate Root, Value Objects, portas e adaptadores.
 
 Esses problemas fazem parte da atividade e não devem ser corrigidos antes da entrega aos alunos.
+
+Forkando o projeto
